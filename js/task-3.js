@@ -3,7 +3,7 @@ const output = document.querySelector("#name-output");
 function handlerName(event) {
   const trimedValue = event.target.value.trim();
   if (trimedValue === "") {
-    output.textContent = "Anonimous";
+    output.textContent = "Anonymous";
   } else {
     output.textContent = trimedValue;
   }
